@@ -36,3 +36,11 @@ All four W4 live SciLayer preprints were individually added to and verified on t
 ## W4 atomic PR reconciliation (2026-12-28)
 
 [Individual W4 papers, replacement PRs, Lean sources and new CI receipts](research/ym-wilson-w4-20261228/MODULAR_PR_REGISTER.md). Original bundled PR links above are historical and superseded; follow the individual register for active reviews.
+
+
+## W5 publications and verification receipts
+
+- **W5-D1** · [paper](https://github.com/ilakkmanoharan/YangMillsResearch/blob/6eeba3e6b6be2b327c8ffc31a9fb8a9f3e9b6a9a/research/ym-wilson-w5-20261228/W5-D1/Research_Paper.pdf) · [PR](https://github.com/ilakkmanoharan/YangMillsResearch/pull/5) · [Lean audit](https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52269974082) · [SciLayer target](https://sci-layer.vercel.app/articles/ym-w5-endpoint-likelihood). Actual Wilson obligation remains open.
+- **W5-E1** · [paper](https://github.com/ilakkmanoharan/YangMillsResearch/blob/f86c53aa59a17c0288794b7adaf32b7250781d15/research/ym-wilson-w5-20261228/W5-E1/Research_Paper.pdf) · [PR](https://github.com/ilakkmanoharan/YangMillsResearch/pull/7) · [Lean audit](https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52270003772) · [SciLayer target](https://sci-layer.vercel.app/articles/ym-w5-physical-innovation). Actual Wilson obligation remains open.
+- **W5-54** · [paper](https://github.com/ilakkmanoharan/YangMillsResearch/blob/ecfed5fb958a91e2c32479af25a428b7c5fd13e0/research/ym-wilson-w5-20261228/W5-54/Research_Paper.pdf) · [PR](https://github.com/ilakkmanoharan/YangMillsResearch/pull/6) · [Lean audit](https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52269998509) · [SciLayer target](https://sci-layer.vercel.app/articles/ym-w5-compact-spectral). Actual Wilson obligation remains open.
+- **W5-55** · [paper](https://github.com/ilakkmanoharan/YangMillsResearch/blob/da2e24af4a9cc31a7045342b83ec7ee480db57cd/research/ym-wilson-w5-20261228/W5-55/Research_Paper.pdf) · [PR](https://github.com/ilakkmanoharan/YangMillsResearch/pull/8) · [Lean audit](https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52270011388) · [SciLayer target](https://sci-layer.vercel.app/articles/ym-w5-rotation-score). Actual Wilson obligation remains open.
