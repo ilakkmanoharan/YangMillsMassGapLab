@@ -1,2 +1,1 @@
-# Experiments
-Exact rational fixtures in the shared tests directory; no simulation of the continuum Wilson limit claimed.
+Exact finite arithmetic fixtures are in [tests](../tests/test_reductions.py); no continuum Wilson simulation is claimed.
