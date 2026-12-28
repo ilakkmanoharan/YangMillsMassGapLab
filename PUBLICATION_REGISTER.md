@@ -13,3 +13,12 @@ This initial index links archival receipts; verify platform-specific status befo
 Public profiles: [ORCID](https://orcid.org/0009-0008-8073-5416), [Google Scholar](https://scholar.google.com/citations?user=15tm5G8AAAAJ), [SciLayer](https://sci-layer.vercel.app), [LeftToSolve](https://lefttosolve.com/a/ilakkmanoharan). Prior SciLayer article and individual PDF links are in packet receipts. alphaXiv, arXiv and Figshare require venue-specific eligibility and verification; no new publication assumed.
 
 See [chapter catalog](CATALOG.md) and [PR index](PR_INDEX.md).
+
+## W4 live publication and repository receipts
+
+- L5D3-W4: [SciLayer live preprint](https://sci-layer.vercel.app/articles/ym-w4-endpoint-entropy) · [individual receipt](research/ym-wilson-w4-20261228/L5D3-W4/PUBLICATION_RECEIPTS.md).
+- L5E3-W4: [SciLayer live preprint](https://sci-layer.vercel.app/articles/ym-w4-separator-coercivity) · [individual receipt](research/ym-wilson-w4-20261228/L5E3-W4/PUBLICATION_RECEIPTS.md).
+- YM-54-W4: [SciLayer live preprint](https://sci-layer.vercel.app/articles/ym-w4-correlation-persistence) · [individual receipt](research/ym-wilson-w4-20261228/YM-54-W4/PUBLICATION_RECEIPTS.md).
+- YM-55-W4: [SciLayer live preprint](https://sci-layer.vercel.app/articles/ym-w4-rotation-score) · [individual receipt](research/ym-wilson-w4-20261228/YM-55-W4/PUBLICATION_RECEIPTS.md).
+
+[W4 full register](research/ym-wilson-w4-20261228/PUBLICATION_RECEIPTS.md). No W4 DOI yet. Source archives include 31 historical PDFs plus 4 W4 PDFs; additional chapter 08 papers and original public blob provenance in archive/ADDITIONAL_SOURCE_PROVENANCE.md.

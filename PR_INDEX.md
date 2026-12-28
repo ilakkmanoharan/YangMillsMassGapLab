@@ -46,3 +46,15 @@ Discovered through GitHub search on 28 December 2026; not an exhaustive historic
 - [Owner research archive: four YM-GR papers and exact discrete proof companions](https://github.com/ilakkmanoharan/TauCetiRoadmap/pull/3) — open (draft)
 - [batch 1 file: wpc-yang-mills-existence-and-mass-gap.R1.H2.R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/pull/333550) — closed
 - [batch 1 file: wpc-yang-mills-existence-and-mass-gap.R1.H2.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/pull/336178) — closed
+
+## W4 stacked owner-fork PRs (new)
+
+- [ilak-conjectures — W4](https://github.com/ilakkmanoharan/ilak-conjectures/pull/38) — draft, verified source read-back
+- [LemmaPilot-evidence — W4](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/17) — draft, verified source read-back
+- [lemmalib — W4](https://github.com/ilakkmanoharan/lemmalib/pull/44) — draft, verified source read-back
+- [formal-conjectures — W4](https://github.com/ilakkmanoharan/formal-conjectures/pull/13) — draft, verified source read-back
+- [TauCetiRoadmap — W4](https://github.com/ilakkmanoharan/TauCetiRoadmap/pull/7) — draft, verified source read-back
+- [formal-papers-2026 — W4](https://github.com/ilakkmanoharan/formal-papers-2026/pull/17) — draft, verified source read-back
+- [open-math-agents — W4](https://github.com/ilakkmanoharan/open-math-agents/pull/43) — draft, verified source read-back
+- [cslib-frontier — W4](https://github.com/ilakkmanoharan/cslib-frontier/pull/17) — draft, verified source read-back
+- [mathlib4 — W4](https://github.com/ilakkmanoharan/mathlib4/pull/22) — draft, verified source read-back
