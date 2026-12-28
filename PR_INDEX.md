@@ -58,3 +58,7 @@ Discovered through GitHub search on 28 December 2026; not an exhaustive historic
 - [open-math-agents — W4](https://github.com/ilakkmanoharan/open-math-agents/pull/43) — draft, verified source read-back
 - [cslib-frontier — W4](https://github.com/ilakkmanoharan/cslib-frontier/pull/17) — draft, verified source read-back
 - [mathlib4 — W4](https://github.com/ilakkmanoharan/mathlib4/pull/22) — draft, verified source read-back
+
+## W4 atomic PR reconciliation (2026-12-28)
+
+[Individual W4 papers, replacement PRs, Lean sources and new CI receipts](research/ym-wilson-w4-20261228/MODULAR_PR_REGISTER.md). Original bundled PR links above are historical and superseded; follow the individual register for active reviews.
