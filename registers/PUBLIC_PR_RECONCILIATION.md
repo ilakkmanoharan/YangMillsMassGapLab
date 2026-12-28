@@ -1,0 +1,117 @@
+# Public PR reconciliation — 2026-12-28
+
+111 deduplicated search-discovered candidate research PR records, additional to historical PR_INDEX and individual receipts. Search scope and result caps mean this is not an exhaustive branch-level audit. A closed search result is not proof of merge; candidate records require exact claim matching. No private repo PR URLs are exposed.
+
+- [Research archive: YM-53B.7d-H2-W-L localized midpoint affinity](https://github.com/ilakkmanoharan/cslib-frontier/pull/10) — open (draft)
+- [Owner research archive: four YM-GR papers and exact discrete proof companions](https://github.com/ilakkmanoharan/cslib-frontier/pull/11) — open (draft)
+- [YM actual Wilson: cut coercivity, Gibbs influences, entropy and time reconstruction](https://github.com/ilakkmanoharan/cslib-frontier/pull/13) — open (draft)
+- [Wilson W2 research archive: conditional reductions and supporting certificates](https://github.com/ilakkmanoharan/cslib-frontier/pull/14) — open (draft)
+- [Wilson W3: defect transport, separator influence, smeared observables and rotation defects](https://github.com/ilakkmanoharan/cslib-frontier/pull/15) — open (draft)
+- [Wilson W4 — conditional reductions and discrete formal proof companions](https://github.com/ilakkmanoharan/cslib-frontier/pull/17) — closed (draft)
+- [L5D3-W4 — Endpoint entropy cancellation](https://github.com/ilakkmanoharan/cslib-frontier/pull/18) — open
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/cslib-frontier/pull/19) — open
+- [L5E3-W4 — Physical separator coercivity](https://github.com/ilakkmanoharan/cslib-frontier/pull/20) — open
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/cslib-frontier/pull/21) — open
+- [W5-D1: Sequential likelihood budgets and charged-sector endpoint overlap](https://github.com/ilakkmanoharan/cslib-frontier/pull/23) — open
+- [W5-E1: Martingale innovation Gram bounds for physical-block coercivity](https://github.com/ilakkmanoharan/cslib-frontier/pull/24) — open
+- [W5-54: Compact-time spectral filtering and local nonvanishing criteria](https://github.com/ilakkmanoharan/cslib-frontier/pull/25) — open
+- [W5-55: Gauge-covariant plaquette score fields and the rotation-matching obstruction](https://github.com/ilakkmanoharan/cslib-frontier/pull/26) — open
+- [Wilson W2 research archive: conditional reductions and supporting certificates](https://github.com/ilakkmanoharan/formal-conjectures/pull/10) — open (draft)
+- [Wilson W3: defect transport, separator influence, smeared observables and rotation defects](https://github.com/ilakkmanoharan/formal-conjectures/pull/11) — open (draft)
+- [Wilson W4 — conditional reductions and discrete formal proof companions](https://github.com/ilakkmanoharan/formal-conjectures/pull/13) — closed (draft)
+- [L5E3-W4 — Physical separator coercivity](https://github.com/ilakkmanoharan/formal-conjectures/pull/14) — open
+- [L5D3-W4 — Endpoint entropy cancellation](https://github.com/ilakkmanoharan/formal-conjectures/pull/15) — open
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/formal-conjectures/pull/16) — open
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/formal-conjectures/pull/17) — open
+- [W5-D1: Sequential likelihood budgets and charged-sector endpoint overlap](https://github.com/ilakkmanoharan/formal-conjectures/pull/19) — open
+- [W5-E1: Martingale innovation Gram bounds for physical-block coercivity](https://github.com/ilakkmanoharan/formal-conjectures/pull/20) — open
+- [W5-54: Compact-time spectral filtering and local nonvanishing criteria](https://github.com/ilakkmanoharan/formal-conjectures/pull/21) — open
+- [W5-55: Gauge-covariant plaquette score fields and the rotation-matching obstruction](https://github.com/ilakkmanoharan/formal-conjectures/pull/22) — open
+- [Research archive: YM-53B.7d-H2-W-L localized midpoint affinity](https://github.com/ilakkmanoharan/formal-conjectures/pull/5) — open (draft)
+- [Owner research archive: four YM-GR papers and exact discrete proof companions](https://github.com/ilakkmanoharan/formal-conjectures/pull/6) — open (draft)
+- [YM actual Wilson: cut coercivity, Gibbs influences, entropy and time reconstruction](https://github.com/ilakkmanoharan/formal-conjectures/pull/9) — open (draft)
+- [YM actual Wilson: cut coercivity, Gibbs influences, entropy and time reconstruction](https://github.com/ilakkmanoharan/formal-papers-2026/pull/11) — open (draft)
+- [Wilson W2 research archive: conditional reductions and supporting certificates](https://github.com/ilakkmanoharan/formal-papers-2026/pull/13) — open (draft)
+- [Wilson W3: defect transport, separator influence, smeared observables and rotation defects](https://github.com/ilakkmanoharan/formal-papers-2026/pull/15) — open (draft)
+- [Wilson W4 — conditional reductions and discrete formal proof companions](https://github.com/ilakkmanoharan/formal-papers-2026/pull/17) — closed (draft)
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/formal-papers-2026/pull/19) — open
+- [L5D3-W4 — Endpoint entropy cancellation](https://github.com/ilakkmanoharan/formal-papers-2026/pull/20) — open
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/formal-papers-2026/pull/21) — open
+- [L5E3-W4 — Physical separator coercivity](https://github.com/ilakkmanoharan/formal-papers-2026/pull/22) — open
+- [Research archive: YM-53B.7d-H2-W-L localized midpoint affinity](https://github.com/ilakkmanoharan/formal-papers-2026/pull/5) — open (draft)
+- [Owner research archive: four YM-GR papers and exact discrete proof companions](https://github.com/ilakkmanoharan/formal-papers-2026/pull/6) — open (draft)
+- [IRC and Einstein–Yang–Mills: theory archive and verified supporting lemmas](https://github.com/ilakkmanoharan/ilak-conjectures/pull/15) — open (draft)
+- [CCGV-11 — Yang-Mills field interactions and gravitational curvature](https://github.com/ilakkmanoharan/ilak-conjectures/pull/18) — open (draft)
+- [YM actual Wilson: cut coercivity, Gibbs influences, entropy and time reconstruction](https://github.com/ilakkmanoharan/ilak-conjectures/pull/32) — open (draft)
+- [Wilson W2: weighted transport, block coercivity, correlations and reconstruction](https://github.com/ilakkmanoharan/ilak-conjectures/pull/34) — open (draft)
+- [Wilson W3: defect transport, separator influence, smeared observables and rotation defects](https://github.com/ilakkmanoharan/ilak-conjectures/pull/36) — open (draft)
+- [Wilson W4 — endpoint entropy, physical separator loss, correlation persistence and rotation defects](https://github.com/ilakkmanoharan/ilak-conjectures/pull/38) — closed (draft)
+- [L5D3-W4 — Endpoint entropy cancellation](https://github.com/ilakkmanoharan/ilak-conjectures/pull/45) — open
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/ilak-conjectures/pull/46) — open
+- [L5E3-W4 — Physical separator coercivity](https://github.com/ilakkmanoharan/ilak-conjectures/pull/47) — open
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/ilak-conjectures/pull/48) — open
+- [Research draft: Yang–Mills Wilson physical-scale block certificates](https://github.com/ilakkmanoharan/ilak-conjectures/pull/6) — open (draft)
+- [Review YM-31–56 spectral and multiscale research register](https://github.com/ilakkmanoharan/lemmalib/pull/23) — open (draft)
+- [IRC and Einstein–Yang–Mills: theory archive and verified supporting lemmas](https://github.com/ilakkmanoharan/lemmalib/pull/31) — open (draft)
+- [YM actual Wilson: cut coercivity, Gibbs influences, entropy and time reconstruction](https://github.com/ilakkmanoharan/lemmalib/pull/38) — open (draft)
+- [Wilson W2: weighted transport, block coercivity, correlations and reconstruction](https://github.com/ilakkmanoharan/lemmalib/pull/40) — open (draft)
+- [Wilson W3: defect transport, separator influence, smeared observables and rotation defects](https://github.com/ilakkmanoharan/lemmalib/pull/42) — open (draft)
+- [Wilson W4 — endpoint entropy, physical separator loss, correlation persistence and rotation defects](https://github.com/ilakkmanoharan/lemmalib/pull/44) — closed (draft)
+- [L5D3-W4 — Endpoint entropy cancellation](https://github.com/ilakkmanoharan/lemmalib/pull/50) — open
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/lemmalib/pull/51) — open
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/lemmalib/pull/52) — open
+- [L5E3-W4 — Physical separator coercivity](https://github.com/ilakkmanoharan/lemmalib/pull/53) — open
+- [YM actual Wilson: cut coercivity, Gibbs influences, entropy and time reconstruction](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/11) — open (draft)
+- [Wilson W2: weighted transport, block coercivity, correlations and reconstruction](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/13) — open (draft)
+- [Wilson W3: defect transport, separator influence, smeared observables and rotation defects](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/15) — open (draft)
+- [Wilson W4 — endpoint entropy, physical separator loss, correlation persistence and rotation defects](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/17) — closed (draft)
+- [L5D3-W4 — Endpoint entropy cancellation](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/24) — open
+- [L5E3-W4 — Physical separator coercivity](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/25) — open
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/26) — open
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/27) — open
+- [Research archive: YM-53B.7d-H2-W-L localized midpoint affinity](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/3) — open (draft)
+- [IRC and Einstein–Yang–Mills: theory archive and verified supporting lemmas](https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/6) — open (draft)
+- [Research archive: YM-53B.7d-H2-W-L localized midpoint affinity](https://github.com/ilakkmanoharan/mathlib4/pull/14) — open (draft)
+- [Owner research archive: four YM-GR papers and exact discrete proof companions](https://github.com/ilakkmanoharan/mathlib4/pull/16) — open (draft)
+- [YM actual Wilson: cut coercivity, Gibbs influences, entropy and time reconstruction](https://github.com/ilakkmanoharan/mathlib4/pull/18) — open (draft)
+- [Wilson W2 research archive: conditional reductions and supporting certificates](https://github.com/ilakkmanoharan/mathlib4/pull/19) — open (draft)
+- [Wilson W3: defect transport, separator influence, smeared observables and rotation defects](https://github.com/ilakkmanoharan/mathlib4/pull/20) — open (draft)
+- [Wilson W4 — conditional reductions and discrete formal proof companions](https://github.com/ilakkmanoharan/mathlib4/pull/22) — closed (draft)
+- [L5D3-W4 — Endpoint entropy cancellation](https://github.com/ilakkmanoharan/mathlib4/pull/23) — open
+- [L5E3-W4 — Physical separator coercivity](https://github.com/ilakkmanoharan/mathlib4/pull/24) — open
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/mathlib4/pull/25) — open
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/mathlib4/pull/26) — open
+- [Research archive: YM-53B.7d-H2-W-L localized midpoint affinity](https://github.com/ilakkmanoharan/open-math-agents/pull/31) — open (draft)
+- [Owner research archive: four YM-GR papers and exact discrete proof companions](https://github.com/ilakkmanoharan/open-math-agents/pull/32) — open (draft)
+- [YM actual Wilson: cut coercivity, Gibbs influences, entropy and time reconstruction](https://github.com/ilakkmanoharan/open-math-agents/pull/36) — open (draft)
+- [Wilson W2 research archive: conditional reductions and supporting certificates](https://github.com/ilakkmanoharan/open-math-agents/pull/38) — open (draft)
+- [Wilson W3: defect transport, separator influence, smeared observables and rotation defects](https://github.com/ilakkmanoharan/open-math-agents/pull/40) — open (draft)
+- [Wilson W4 — conditional reductions and discrete formal proof companions](https://github.com/ilakkmanoharan/open-math-agents/pull/43) — closed (draft)
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/open-math-agents/pull/49) — open
+- [L5D3-W4 — Endpoint entropy cancellation](https://github.com/ilakkmanoharan/open-math-agents/pull/50) — open
+- [L5E3-W4 — Physical separator coercivity](https://github.com/ilakkmanoharan/open-math-agents/pull/51) — open
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/open-math-agents/pull/52) — open
+- [W5-55: Gauge-covariant plaquette score fields and the rotation-matching obstruction](https://github.com/ilakkmanoharan/open-math-agents/pull/58) — open
+- [W5-E1: Martingale innovation Gram bounds for physical-block coercivity](https://github.com/ilakkmanoharan/open-math-agents/pull/59) — open
+- [W5-D1: Sequential likelihood budgets and charged-sector endpoint overlap](https://github.com/ilakkmanoharan/open-math-agents/pull/60) — open
+- [W5-54: Compact-time spectral filtering and local nonvanishing criteria](https://github.com/ilakkmanoharan/open-math-agents/pull/61) — open
+- [W5-54: Compact-time spectral filtering and local nonvanishing criteria](https://github.com/ilakkmanoharan/TauCetiRoadmap/pull/11) — open
+- [Owner research archive: four YM-GR papers and exact discrete proof companions](https://github.com/ilakkmanoharan/TauCetiRoadmap/pull/3) — open (draft)
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/TauCetiRoadmap/pull/8) — open
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/TauCetiRoadmap/pull/9) — open
+- [YM-55-W4 — Dynamical rotation-defect control](https://github.com/ilakkmanoharan/YangMillsResearch/pull/1) — open
+- [W6-E1: Weighted innovation Gram contraction and average-overlap charged coercivity](https://github.com/ilakkmanoharan/YangMillsResearch/pull/10) — open
+- [W6-D1: Quadratic conditional likelihood budgets for Wilson endpoint mixtures](https://github.com/ilakkmanoharan/YangMillsResearch/pull/11) — open
+- [W6-54: Local SU(2) variance and a dual finite-energy spectral witness](https://github.com/ilakkmanoharan/YangMillsResearch/pull/12) — open
+- [L5E3-W4 — Physical separator coercivity](https://github.com/ilakkmanoharan/YangMillsResearch/pull/2) — open
+- [YM-54-W4 — Renormalized correlation persistence](https://github.com/ilakkmanoharan/YangMillsResearch/pull/3) — open
+- [L5D3-W4 — Endpoint entropy cancellation](https://github.com/ilakkmanoharan/YangMillsResearch/pull/4) — open
+- [W5-D1: Sequential likelihood budgets and charged-sector endpoint overlap](https://github.com/ilakkmanoharan/YangMillsResearch/pull/5) — open
+- [W5-54: Compact-time spectral filtering and local nonvanishing criteria](https://github.com/ilakkmanoharan/YangMillsResearch/pull/6) — open
+- [W5-E1: Martingale innovation Gram bounds for physical-block coercivity](https://github.com/ilakkmanoharan/YangMillsResearch/pull/7) — open
+- [W5-55: Gauge-covariant plaquette score fields and the rotation-matching obstruction](https://github.com/ilakkmanoharan/YangMillsResearch/pull/8) — open
+- [W6-55: Covariant link deformation normalization and conditional rotation matching](https://github.com/ilakkmanoharan/YangMillsResearch/pull/9) — open
+- [[batch] 1 file: wpc-yang-mills-existence-and-mass-gap.R1.H2.R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/pull/333550) — closed
+- [[batch] 1 file: wpc-yang-mills-existence-and-mass-gap.R1.H2.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/pull/336178) — closed
+
+[Original historical index](../PR_INDEX.md) · [External contributions and credit](../EXTERNAL_CONTRIBUTIONS.md) · [W4 individual replacement batches](../research/ym-wilson-w4-20261228/MODULAR_PR_REGISTER.md) · [W5 final receipts](../research/ym-wilson-w5-20261228/PUBLICATION_RECEIPTS_FINAL.md).
