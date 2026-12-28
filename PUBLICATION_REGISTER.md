@@ -30,3 +30,5 @@ See [chapter catalog](CATALOG.md) and [PR index](PR_INDEX.md).
 - [ym-wilson-actual-20261227 final receipt](archive/research/ym-wilson-actual-20261227/PUBLICATION_RECEIPTS_FINAL.md) — source commit 5512a32944f8a4b5b110cce548ad3b6accdbee51.
 
 The L5 six-paper suite has a published Zenodo collection and six recorded alphaXiv AI Track links. The uniform-continuum packet's receipt records these *predecessor* publications, not a new DOI. Actual W, W2 and W3 Zenodo collections have archived receipts; alphaXiv W/W2/W3 remain recorded as blocked by a preserved draft, not published.
+
+All four W4 live SciLayer preprints were individually added to and verified on the author's ORCID works profile and Google Scholar profile. Manual Scholar entries are not confirmation of search indexing; email remains unverified. See W4 individual receipts.
