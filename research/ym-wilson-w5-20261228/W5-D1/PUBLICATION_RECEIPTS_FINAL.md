@@ -14,3 +14,7 @@
   - [formal-papers-2026](https://github.com/ilakkmanoharan/formal-papers-2026/pull/30) — `e25bac9bef06dc980a80929330c7e5aa66499b50`
 - Three or fewer standard-axiom discrete theorems (three checked per batch); all actual Wilson uniform hypotheses open.
 - No new Zenodo DOI or alphaXiv/arXiv/Figshare record asserted. Author and independent review outstanding. Private sources/PR links not exposed in this public register.
+
+- ORCID work manually added and verified on [profile](https://orcid.org/0009-0008-8073-5416).
+- [Google Scholar manually added record](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=15tm5G8AAAAJ&citation_for_view=15tm5G8AAAAJ:MXK_kJrjxJIC). Indexing not established.
+- See [closeout register](../PUBLICATION_RECEIPTS_FINAL.md).

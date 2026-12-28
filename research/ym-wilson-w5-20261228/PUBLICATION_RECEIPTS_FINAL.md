@@ -70,3 +70,16 @@ December 28, 2026. Four live SciLayer preprints observed through browser after p
   - [formal-papers-2026](https://github.com/ilakkmanoharan/formal-papers-2026/pull/31) — `fc981a2d964be08be258d66aa5a51f16e3bca712`
 - Three or fewer standard-axiom discrete theorems (three checked per batch); all actual Wilson uniform hypotheses open.
 - No new Zenodo DOI or alphaXiv/arXiv/Figshare record asserted. Author and independent review outstanding. Private sources/PR links not exposed in this public register.
+
+## Profile and synchronization closeout
+
+- All four W5 titles manually added to and visibly verified in [ORCID works](https://orcid.org/0009-0008-8073-5416) as public preprints; total works increased from 52 to 56.
+- All four individual records verified in [Google Scholar profile](https://scholar.google.com/citations?user=15tm5G8AAAAJ); profile email remains unverified and automatic search indexing is not established.
+  - [W5-D1 Scholar record](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=15tm5G8AAAAJ&citation_for_view=15tm5G8AAAAJ:MXK_kJrjxJIC)
+  - [W5-E1 Scholar record](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=15tm5G8AAAAJ&citation_for_view=15tm5G8AAAAJ:3fE2CSJIrl8C)
+  - [W5-54 Scholar record](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=15tm5G8AAAAJ&citation_for_view=15tm5G8AAAAJ:kNdYIx-mwKoC)
+  - [W5-55 Scholar record](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=15tm5G8AAAAJ&citation_for_view=15tm5G8AAAAJ:KlAtU1dfN6UC)
+- All 45 non-draft paper-specific PR descriptions updated with their live SciLayer paper links and this register; verified tool read-back success.
+- All 12 backup batch copies verified: identical SHA256SUMS and matching PDF Git blob hashes. Private PR/branch links preserved separately; do not expose them in this public receipt.
+- Rendering-only SciLayer commit [3503ae5](https://github.com/ilakkmanoharan/SciLayer/commit/3503ae55cdf25c123b5e8065822e373ea6f41942), Vercel status at closeout: success. The original production deployment was confirmed and all four published pages directly observed.
+- Zenodo and alphaXiv: new manuscript-specific human review/eligibility and attestations not recorded; do not certify them on author's behalf. No new DOI or acceptance claimed. arXiv/ Figshare: no eligible deposit verified; independent mathematical review outstanding.
