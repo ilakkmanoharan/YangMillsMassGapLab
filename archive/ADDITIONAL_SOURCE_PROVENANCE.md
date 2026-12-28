@@ -1,0 +1,48 @@
+# Additional public source provenance
+
+IRC: 8b3daf524cd2d6e269ebab8f66507e10efb4c818; CCGV: 8f13ef7a5715db01577845e2a16e0bb12b4b4c60. Original blob SHA; redacted entries are not byte-identical. Raw conversation intentionally excluded.
+
+- archive/theory/interaction-rotation-curvature/IRC.lean: e21991d9f2be1d072be3a4e1a9c9ba1b916b9df5
+- archive/theory/interaction-rotation-curvature/AUDIT.md: 4c516a9cd2c019e21e2ebf329bf6f6ae9dbcf270
+- archive/theory/interaction-rotation-curvature/test_irc.py: dd7c2c36662c0a24255d5d7767fe1ccf5d039570
+- archive/theory/interaction-rotation-curvature/TESTS.txt: 72d5c4ecb4b3bcf67c061bf1a56dc1d833391e33
+- archive/theory/interaction-rotation-curvature/manuscript.md: ae4aad533f58d8ffd1b77fc9916dc5e24f5689f4
+- archive/new-conjectures-catelog/CCGV-11/PAPER.md: e989270250c92711665a0ffb2e9bae55a14d1fe3
+- archive/new-conjectures-catelog/CCGV-11/PAPER.pdf: ca9a4c6091b09d200062e9f62efd708e8304d714
+- archive/theory/interaction-rotation-curvature/IRC_Einstein_Yang_Mills_Research.pdf: 80491dff32359107445aecddf5da270c62a65302
+- archive/research/CCGV-11A/OPEN_PROBLEMS.md: 96f91619a68b6e5d2d2798d115bdf716762856a8
+- archive/research/CCGV-11A/CONJECTURES.md: 02a550fbc091e437cd394e2edea2f119fa152bbb
+- archive/research/CCGV-11A/README.md: d3248c1084c8aee4cb91c361fae39909c355e67f
+- archive/research/CCGV-11A/RELEASE.md: 80195f65495ab2189cf139053441c636d0dbcb42
+- archive/research/CCGV-11A/LEAN_AUDIT.md: cb2414ecf6a9c56218bc892bcb4ce0d7a21a1379 (restricted URL redaction)
+- archive/research/CCGV-11A/REDUCTIONS.md: ae7e27271477d9eec813857f0dcaacc2adf030aa
+- archive/research/CCGV-11A/PUBLICATION_RECEIPTS.md: b417fd46ce025fb821f255c8682a5b367acf4180 (restricted URL redaction)
+- archive/research/CCGV-11A/Research_Paper.pdf: c210e4bdbc83add8ac04f8e82b101261880c66a7
+- archive/research/CCGV-11A/SHA256SUMS: 717128fe13c767a62b0ca3dcc3d8efce9ed58f58
+- archive/research/CCGV-11A/evidence/lean-audit.log: f07bbb8ed8da181c05386a80d8a7003e618da597
+- archive/research/CCGV-11A/manuscript.md: 08df07999d3c6afbb4f54b8c43da2ebcd6219c15
+- archive/research/CCGV-11A/lean/Support.lean: 069132aa3c99f205932d6cecda5f9ec9cd1d2125
+- archive/research/CCGV-11A/evidence/regression.log: c7a4a1b5ee6913260c5c18288e5e67a94764a868
+- archive/research/CCGV-11A/experiments/run.py: 1995ed8b4f9d0a8db9cc07f275c73a27287394ad
+- archive/research/CCGV-11A/evidence/scilayer-upload-receipt.md: 1543da249acee115f9fe3b908e20afebd9790f28
+- archive/research/CCGV-11A/evidence/results.json: a1dd5cba921c7e079f89aee7a0c1cc2f1ba849d5
+- archive/research/CCGV-11B/CONJECTURES.md: e39ed24f7f050457f3e7516a9284ae752b67c03d
+- archive/research/CCGV-11B/PUBLICATION_RECEIPTS.md: e4520f6699c1a4fcdf17cef09724b65628301f88
+- archive/research/CCGV-11B/LEAN_AUDIT.md: 324065746e29d12088ee4ac80286114ba106afc3 (restricted URL redaction)
+- archive/research/CCGV-11A/tests/test_regression.py: 5780e92033a0a2fbfdd3a3601e43335256af210c
+- archive/research/CCGV-11A/publication-metadata.json: 5a2ad7bddf3d5f829214f72d7a1beffb071a72a6 (restricted URL redaction)
+- archive/research/CCGV-11B/README.md: 7cdffc0c49ff4061b9960dc084d8decbf8f87e60
+- archive/research/CCGV-11B/OPEN_PROBLEMS.md: abc5afaeda84fa1bfc9f2dd025ae3ffcb74e1e8a
+- archive/research/CCGV-11B/REDUCTIONS.md: f1a9f33281ee0320ff0ee1a883009d56b6ab1473
+- archive/research/CCGV-11B/experiments/run.py: 63089d93a21eab5c88ec0376776410732d90a495
+- archive/research/CCGV-11B/RELEASE.md: 609a837b86e0626f9dc82800b304822395986e22
+- archive/research/CCGV-11B/evidence/scilayer-upload-receipt.md: 5d7cb1e8e329b2a3516de7e86a1a9eaca2a3dcad
+- archive/research/CCGV-11B/evidence/regression.log: 022fce09115d61e7b2cca3c88f1870f240a37463
+- archive/research/CCGV-11B/evidence/results.json: f84a7d5a9d9bfbff55fba8c4b957c37055a9a57a
+- archive/research/CCGV-11B/evidence/lean-audit.log: eb1d559049015a61d18260247b71c12755672edf
+- archive/research/CCGV-11B/SHA256SUMS: 266d1867f0fbda95ebbf35128521b6e8ae6ad2c1
+- archive/research/CCGV-11B/Research_Paper.pdf: 0c380eab8194c46ec28263ed076e10af75ce2747
+- archive/research/CCGV-11B/lean/Support.lean: 488c34b8845eb42960f81aa213416f6b82c3d25e
+- archive/research/CCGV-11B/manuscript.md: 5ea1120411cc48cbdbcb82fe39b24794b2240f3d
+- archive/research/CCGV-11B/publication-metadata.json: 81d24c8be512d09e92884fe2f7926c890fca92b3
+- archive/research/CCGV-11B/tests/test_regression.py: 9ba15a650a66750d8dac893686a169fa66c5c02f
