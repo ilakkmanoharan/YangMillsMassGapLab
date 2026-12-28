@@ -1,2 +1,1 @@
-# Evidence
-Root audit and tests supply evidence for discrete supporting results only.
+The compiler extract preserves the original hosted audit timestamp; local test output is from the modular subset. See [audit](../LEAN_AUDIT.md).
