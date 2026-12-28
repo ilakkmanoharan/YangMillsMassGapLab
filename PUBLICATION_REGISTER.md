@@ -22,3 +22,11 @@ See [chapter catalog](CATALOG.md) and [PR index](PR_INDEX.md).
 - YM-55-W4: [SciLayer live preprint](https://sci-layer.vercel.app/articles/ym-w4-rotation-score) · [individual receipt](research/ym-wilson-w4-20261228/YM-55-W4/PUBLICATION_RECEIPTS.md).
 
 [W4 full register](research/ym-wilson-w4-20261228/PUBLICATION_RECEIPTS.md). No W4 DOI yet. Source archives include 31 historical PDFs plus 4 W4 PDFs; additional chapter 08 papers and original public blob provenance in archive/ADDITIONAL_SOURCE_PROVENANCE.md.
+
+## Historical final receipts (supersede preliminary receipts)
+
+- [ym-53b7d-h2-w-l5 final receipt](archive/research/ym-53b7d-h2-w-l5/PUBLICATION_RECEIPTS_FINAL.md) — source commit ae8a01cd188578ee3244549926d9a43dce006e94.
+- [ym-uniform-continuum-20261227 final receipt](archive/research/ym-uniform-continuum-20261227/PUBLICATION_RECEIPTS_FINAL.md) — source commit ae8a01cd188578ee3244549926d9a43dce006e94.
+- [ym-wilson-actual-20261227 final receipt](archive/research/ym-wilson-actual-20261227/PUBLICATION_RECEIPTS_FINAL.md) — source commit 5512a32944f8a4b5b110cce548ad3b6accdbee51.
+
+The L5 six-paper suite has a published Zenodo collection and six recorded alphaXiv AI Track links. The uniform-continuum packet's receipt records these *predecessor* publications, not a new DOI. Actual W, W2 and W3 Zenodo collections have archived receipts; alphaXiv W/W2/W3 remain recorded as blocked by a preserved draft, not published.
