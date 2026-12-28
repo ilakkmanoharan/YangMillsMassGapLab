@@ -8,11 +8,11 @@ A public research archive documenting the route toward the four-dimensional Yang
 
 ## Theory-first library
 
-[Browse theories, research areas, questions and lemma batches](theory/README.md). [Source coverage](registers/SOURCE_COVERAGE.md) · [Machine-readable lemma catalog](registers/LEMMA_CATALOG.json).
+[Browse theories, research areas, questions and lemma batches](theory/README.md) · [source coverage](registers/SOURCE_COVERAGE.md) · [lemma catalog](registers/LEMMA_CATALOG.json) · [source provenance](registers/SOURCE_PROVENANCE.json).
 
-## Most recent milestone — W5/W6
+## Most recent milestone — W6
 
-[Four W5 papers and verification source](research/ym-wilson-w5-20261228/README.md).
+[Four W6 papers and verification source](research/ym-wilson-w6-20261228/README.md) · [W5 archive](research/ym-wilson-w5-20261228/README.md).
 
 ## Scope and attribution
 
@@ -26,6 +26,3 @@ Research direction: Ilakkuvaselvi Manoharan ([ORCID](https://orcid.org/0009-0008
 4. Relativistic continuum reconstruction and survival of the gap.
 
 Read the original [Clay problem statement](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf).
-
-
-The W6 batch PRs are separately indexed in the theory library. The actual uniform Wilson and continuum hypotheses are open.
