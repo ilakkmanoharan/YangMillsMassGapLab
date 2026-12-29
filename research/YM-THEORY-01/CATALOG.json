@@ -470,7 +470,35 @@
                 "W6-D1.R3.H10 #83",
                 "W6-D1.R3.H9 #79"
               ],
-              "next_action": "Study actual Wilson common-history reveal sets and local correction cost: characterize physical winding-cycle obstruction and hidden admissible center transforms, uniform weak-coupling scaling remains open."
+              "next_action": "Study actual Wilson common-history reveal sets and local correction cost: characterize physical winding-cycle obstruction and hidden admissible center transforms, uniform weak-coupling scaling remains open.",
+              "archive_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/61",
+              "archive_packet_head": "aaa1db7a00306d4c67660704fd57e9d2531059b9",
+              "public_archives": [
+                {
+                  "repo": "ilakkmanoharan/LemmaPilot-evidence",
+                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/84",
+                  "head": "3fc18e8792d094a767062b1103cd6f0e9c98699e",
+                  "canonical_blobs_matched": 23
+                },
+                {
+                  "repo": "ilakkmanoharan/ilak-conjectures",
+                  "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/107",
+                  "head": "6a0e9d6c6b21d5758e33d36b43f23bd96f5a1d15",
+                  "canonical_blobs_matched": 23
+                },
+                {
+                  "repo": "ilakkmanoharan/lemmalib",
+                  "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/111",
+                  "head": "56d9b0da3f30baf360db875e7cf690a938f0934b",
+                  "canonical_blobs_matched": 23
+                },
+                {
+                  "repo": "ilakkmanoharan/YangMillsMassGapLab",
+                  "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/61",
+                  "head": "aaa1db7a00306d4c67660704fd57e9d2531059b9",
+                  "canonical_blobs_matched": 23
+                }
+              ]
             }
           ]
         }
