@@ -1123,10 +1123,20 @@
       "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/",
       "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/pdf/manuscript.pdf",
       "source_repo": "ilakkmanoharan/YangMillsResearch",
-      "source_ref": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+      "source_ref": "adee922f7946cb226aa8aaf93bcc2d66c7ea3da4",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/59",
-      "status": "conditional analytic; scalar Lean unexecuted; axiom verdict unobserved",
-      "packet_file_count": 19
+      "status": "conditional analytic; scalar Lean unexecuted; axiom verdict unobserved; physical hypotheses open",
+      "packet_file_count": 20,
+      "revision_history": [
+        {
+          "source_ref": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+          "packet_file_count": 19,
+          "status": "conditional analytic; scalar Lean unexecuted; axiom verdict unobserved"
+        }
+      ],
+      "source_ref_scope": "immutable corrected packet, not a self-referential registry commit",
+      "identity_map": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/IDENTITIES.json",
+      "paper_id_scope": "MANIFEST paper.id values are historical artifact labels; chain R1.H1-review-v0.1 maps to scientific R2.H1; local is R1.H1."
     }
   ]
 }
