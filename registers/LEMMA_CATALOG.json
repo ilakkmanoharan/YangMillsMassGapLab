@@ -516,7 +516,24 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/12",
-      "packet_file_count": 17
+      "packet_file_count": 17,
+      "extensions": [
+        {
+          "id": "W6-54.R2.H2",
+          "path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2",
+          "source_repo": "ilakkmanoharan/YangMillsResearch",
+          "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+          "current_review_head": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/54",
+          "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/53",
+          "pdf": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/pdf/manuscript.pdf",
+          "companion_pdf": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/companion/proof.pdf",
+          "packet_file_count": 11,
+          "status": "Conditional analytic proof and abstract infimum sharpness; scoped Lean candidate unexecuted, axioms unobserved. Actual Wilson probe and mass gap OPEN.",
+          "evidence": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/CHECKER_STATUS.md",
+          "official_receipt": null
+        }
+      ]
     },
     {
       "id": "YM-MIDPOINT-OBSTRUCTION",
