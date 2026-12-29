@@ -480,7 +480,23 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/10",
-      "packet_file_count": 17
+      "packet_file_count": 17,
+      "extensions": [
+        {
+          "id": "W6-E1.R2.H4",
+          "path": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4",
+          "source_repo": "ilakkmanoharan/YangMillsResearch",
+          "source_ref": "3d3ca0b83117b3c9a5d0bd25d59715405ce1e420",
+          "current_review_head": "6615b7f4a1d24df3a1d1b1c839ad3c0c35994689",
+          "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/52",
+          "component_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/51",
+          "pdf": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/pdf/manuscript.pdf",
+          "companion_pdf": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/companion/proof.pdf",
+          "packet_file_count": 11,
+          "status": "Conditional analytic proof, abstract sharpness; candidate Lean source unexecuted, axiom status unknown. Actual Wilson and continuum hypotheses open.",
+          "verification_matrix": "theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/VERIFICATION_MATRIX.md"
+        }
+      ]
     },
     {
       "id": "W6-55",
