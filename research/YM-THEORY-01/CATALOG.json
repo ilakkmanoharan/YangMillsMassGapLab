@@ -126,6 +126,34 @@
               "mirror_provenance": "15 packet blobs independently matched against canonical immutable source",
               "mirror_revision": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
               "review_followup": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/49 (subsequent H3b manuscript review; separate exact revision, not a new Lean check)"
+            },
+            {
+              "id": "W6-D1.R3.H4",
+              "status": "conditional analytic; Lean candidates unexecuted; axiom verdict unobserved",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/59",
+              "exact_head": "adee922f7946cb226aa8aaf93bcc2d66c7ea3da4",
+              "component_prs": [
+                "https://github.com/ilakkmanoharan/YangMillsResearch/pull/57",
+                "https://github.com/ilakkmanoharan/YangMillsResearch/pull/58"
+              ],
+              "source_sha256": "2457c29f5daec299115a607d2b7721ef5401d07ebb3e3a69c16cd1d9cde004ab",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/adee922f7946cb226aa8aaf93bcc2d66c7ea3da4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/CHECKER_STATUS.md",
+              "official_status": "no exact target demonstrated; no receipt",
+              "next_action": "Establish actual common-history Wilson representation and uniform angular/radial budgets; run candidates only when trusted included runner available; current review and dependencies pending",
+              "revision_history": [
+                {
+                  "exact_head": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+                  "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/09c4f265b1cd0e391b1b63d4c9133612962df466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/CHECKER_STATUS.md",
+                  "status": "conditional analytic; Lean candidates unexecuted"
+                }
+              ],
+              "exact_head_scope": "immutable packet revision; subsequent registry-only commits tracked separately",
+              "component_heads": [
+                "d51ba0a06511755ee747b9a4e2477bdeeb829266",
+                "218f47c7e9f7a7f91f47b92035817833d5d6e62d"
+              ],
+              "packet_file_count": 20,
+              "identity_map": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/adee922f7946cb226aa8aaf93bcc2d66c7ea3da4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/IDENTITIES.json"
             }
           ]
         }
