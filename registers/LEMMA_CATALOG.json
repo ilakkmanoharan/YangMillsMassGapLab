@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "status": "archive reconciliation; not fresh proof verification",
   "papers": [
     {
@@ -492,7 +492,26 @@
       "source_repo": "ilakkmanoharan/YangMillsResearch",
       "status": "Restricted discrete Lean audit recorded; actual Wilson and continuum hypotheses OPEN.",
       "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/9",
-      "packet_file_count": 17
+      "packet_file_count": 17,
+      "extensions": [
+        {
+          "id": "W6-55.R3.H2",
+          "path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2",
+          "source_repo": "ilakkmanoharan/YangMillsResearch",
+          "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+          "source_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/56",
+          "source_blob": "aac7f32b659d85c3c96b4396683b03114d797536",
+          "pdf": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/pdf/manuscript.pdf",
+          "status": "Conditional analytic; one canonical manuscript and proof appendix; pinned review-only Lean, NOT RUN; no kernel/axiom or official receipt.",
+          "packet_file_count": 17,
+          "revision_history": [
+            {
+              "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+              "packet_file_count": 14
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "W6-D1",

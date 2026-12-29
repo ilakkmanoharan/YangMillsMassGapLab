@@ -5311,6 +5311,254 @@
       "source_ref": "f0b1d96a4b34bb94e588b2e734f3d6e1edcc9694",
       "source_path": "research/yang-mills-h2-verified-2026-12-25/conditional-reductions-paper-2026-12-26.md",
       "blob_sha": "a52236bfead4e415559207758de0cccac853b020"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/BATCH_MANIFEST.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/BATCH_MANIFEST.json",
+      "blob_sha": "c108b5779b6671fb312d9f0e3a8f51082f9739c4"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/OPEN_PROBLEMS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/OPEN_PROBLEMS.md",
+      "blob_sha": "f3bbe3535d2749e105d42c42944cbf3cbd886fa6"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/README.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/README.md",
+      "blob_sha": "36d60490dd4e3e4f46cc67cfec3ac628e3b4743c"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/SHA256SUMS",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/SHA256SUMS",
+      "blob_sha": "7e549226319fc11d69f3409a57b68116cba05d6d"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/companion/proof.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/companion/proof.md",
+      "blob_sha": "036cd4abaf836c7b1a083532cf9e348950f3c128"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/companion/proof.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/companion/proof.pdf",
+      "blob_sha": "61bcc2a4b6324d6fdc28c1d169980fce906f53fe"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/CHECKER_STATUS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/CHECKER_STATUS.md",
+      "blob_sha": "41f47b32de46012fc3c19c9b247ada4bd4ef74b3"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lean/LocalDensity.lean",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lean/LocalDensity.lean",
+      "blob_sha": "f64d90242003a41e0f063addf31d22c6b9742f11"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/manuscript.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/manuscript.md",
+      "blob_sha": "aac7f32b659d85c3c96b4396683b03114d797536"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/pdf/manuscript.pdf",
+      "blob_sha": "70cc0d8b00fe73767b1eded3450979d750768808"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/tests/test_local_density.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/tests/test_local_density.py",
+      "blob_sha": "9f32ff50149be8131149037bb72eb8144096bf35"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/VERIFICATION_MATRIX.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/VERIFICATION_MATRIX.md",
+      "blob_sha": "bd9e7b23de29383b44860e1862d1ee57fdce0d46"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/reductions/R3/README.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/reductions/R3/README.md",
+      "blob_sha": "8bb80a0bbf4aea15c3211f81c94e823d2767b05d"
+    },
+    {
+      "batch": "W6-55.R3.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/reductions/R3/hypotheses/R3.H2.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "6c601c9980d9c60fc67e20f687a272836545e8b7",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/reductions/R3/hypotheses/R3.H2.md",
+      "blob_sha": "af0c67d60dece1ee0124dcc83baa7ba2c5c02714"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/BATCH_MANIFEST.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/BATCH_MANIFEST.json",
+      "blob_sha": "16404a466fbeb038cc77e83fc6456a5bcd31f1a3"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/OPEN_PROBLEMS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/OPEN_PROBLEMS.md",
+      "blob_sha": "f3bbe3535d2749e105d42c42944cbf3cbd886fa6"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/README.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/README.md",
+      "blob_sha": "0203029c556383ef7b8f2f5d6a26800745805edb"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/SHA256SUMS",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/SHA256SUMS",
+      "blob_sha": "c26d736019313f6954695e35a6ddc5e3569d43f8"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/companion/proof.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/companion/proof.md",
+      "blob_sha": "036cd4abaf836c7b1a083532cf9e348950f3c128"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/companion/proof.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/companion/proof.pdf",
+      "blob_sha": "61bcc2a4b6324d6fdc28c1d169980fce906f53fe"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/CHECKER_STATUS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/CHECKER_STATUS.md",
+      "blob_sha": "01f97fc7f5e96525724de50e899e74889a77b808"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lake-manifest.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lake-manifest.json",
+      "blob_sha": "23855ce255524b187d96cdcef196c510558b2a50"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lakefile.lean",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lakefile.lean",
+      "blob_sha": "90e71752b2dc0ec112ca595f4deeb05c408af20f"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lean/LocalDensity.lean",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lean/LocalDensity.lean",
+      "blob_sha": "f64d90242003a41e0f063addf31d22c6b9742f11"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lean-toolchain",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/lean-toolchain",
+      "blob_sha": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/manuscript.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/manuscript.md",
+      "blob_sha": "aac7f32b659d85c3c96b4396683b03114d797536"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/pdf/manuscript.pdf",
+      "blob_sha": "70cc0d8b00fe73767b1eded3450979d750768808"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/tests/test_local_density.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/tests/test_local_density.py",
+      "blob_sha": "9f32ff50149be8131149037bb72eb8144096bf35"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/VERIFICATION_MATRIX.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/VERIFICATION_MATRIX.md",
+      "blob_sha": "e273df7dbda580f83a46264f85294cfa47ee5b37"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/reductions/R3/README.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/reductions/R3/README.md",
+      "blob_sha": "8bb80a0bbf4aea15c3211f81c94e823d2767b05d"
+    },
+    {
+      "batch": "W6-55.R3.H2-review-revision",
+      "destination": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/reductions/R3/hypotheses/R3.H2.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "d7f62d43b58b9a3a0c192639cfcf14475bc00211",
+      "source_path": "theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/reductions/R3/hypotheses/R3.H2.md",
+      "blob_sha": "6b1ea1b28aba62150752e4e423340b946eab63ea"
     }
   ]
 }
