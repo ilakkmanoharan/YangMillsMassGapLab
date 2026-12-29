@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "status": "archive reconciliation; not fresh proof verification",
   "papers": [
     {
@@ -1078,6 +1078,43 @@
         "open_obligations": 1,
         "review_status": "open non-draft, read-back verified"
       }
+    },
+    {
+      "id": "W6-D1.R2.H3",
+      "title": "Sharp binary overlap and conditional Wilson separator obstruction",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "status": "Restricted analytic inequality and five exact Lean scalar declarations; conditional rectangular Wilson obstruction only. Continuum Wilson budgets and mass gap remain open.",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/50",
+      "packet_file_count": 15,
+      "component_prs": [
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/48",
+        "https://github.com/ilakkmanoharan/YangMillsResearch/pull/49"
+      ],
+      "checker": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52483923412/job/162365076131",
+      "checker_head": "eba5789d4cadfbc47e4a7adecaddbbfe77d8a194",
+      "source_blob": "01127ee3ea2ac395641ca102e8e2aa0fc5204208",
+      "source_sha256": "07aa6ffdfeb34ae0dc11406ed35cd400330d4cf0280ddec4cf973a216eb65a23",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "declarations": [
+        "likelihood_product",
+        "quadratic_monotone",
+        "event_overlap",
+        "error_product",
+        "binary_sharp_product"
+      ],
+      "scope": "scalar real algebra only; no measure/Jensen/Wilson kernel proof",
+      "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/CHECKER_RECEIPT.md",
+      "mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/48",
+      "official_status": "not eligible exact target demonstrated; no official receipt; classical inequality",
+      "review_followup": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/49 (subsequent H3b manuscript review; separate exact revision, not a new Lean check)"
     }
   ]
 }

@@ -33,3 +33,7 @@
 ## Active next-objective catalog (priority 1)
 
 [Human-readable research queue](research/YM-THEORY-01/CATALOG.md) · [Machine-readable catalog](research/YM-THEORY-01/CATALOG.json) · [Unified workflow](research/workflow/RULEBOOK.md).
+
+### W6-D1.R2.H3 — Sharp binary overlap and conditional separator obstruction
+
+[Parent paper](https://github.com/ilakkmanoharan/YangMillsResearch/blob/e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/pdf/manuscript.pdf) · [COMPONENT H3a](https://github.com/ilakkmanoharan/YangMillsResearch/pull/48) · [COMPONENT H3b](https://github.com/ilakkmanoharan/YangMillsResearch/pull/49) · [Mirror PR](https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/48) · [original checker receipt](https://github.com/ilakkmanoharan/YangMillsResearch/blob/e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/CHECKER_RECEIPT.md) · [exact checker job](https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52483923412/job/162365076131). 15 mirrored packet files match the canonical immutable source `e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4`. Exact five scalar declarations only; axioms propext, Classical.choice, Quot.sound; no proof of the actual Wilson estimates, continuum mass gap, or new official LeftToSolve delivery. The later H3b manuscript correction is tracked separately in its component PR.

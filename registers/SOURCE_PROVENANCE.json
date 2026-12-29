@@ -5311,6 +5311,126 @@
       "source_ref": "f0b1d96a4b34bb94e588b2e734f3d6e1edcc9694",
       "source_path": "research/yang-mills-h2-verified-2026-12-25/conditional-reductions-paper-2026-12-26.md",
       "blob_sha": "a52236bfead4e415559207758de0cccac853b020"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/SHA256SUMS",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/SHA256SUMS",
+      "blob_sha": "0ca34d65d90e6484d2497a84d7ce47f1cd10b6cd"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/CHECKER_RECEIPT.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/CHECKER_RECEIPT.md",
+      "blob_sha": "120875f5751a434742baa09e5a84e666b08a1e0a"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/STATUS.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/STATUS.json",
+      "blob_sha": "4467919b17d1c1e0c6e0b55565451b714ce850a6"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/VERIFICATION_MATRIX.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/VERIFICATION_MATRIX.md",
+      "blob_sha": "6be2d92fb4e8941d6a78de02a9c836e9eb10690b"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/synthetic.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/evidence/synthetic.json",
+      "blob_sha": "22807af998de02f45060f8ff47498880917ccd32"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/experiments/checks.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/experiments/checks.py",
+      "blob_sha": "7560796a937bf552cedefcea7c7511c3f894f926"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/formal/Overlap.lean",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/formal/Overlap.lean",
+      "blob_sha": "01127ee3ea2ac395641ca102e8e2aa0fc5204208"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/formal/lakefile.toml",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/formal/lakefile.toml",
+      "blob_sha": "5e74d8357c9c783faace8b50d0eae9ed0a180740"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/formal/lean-toolchain",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/formal/lean-toolchain",
+      "blob_sha": "7aca1d8a939cc24c413eddd793671cdce7070b74"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/manuscript.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/manuscript.md",
+      "blob_sha": "b8b91eab8611324a8c0ed4214c98c87e3a6e1880"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/papers/R2-H3a.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/papers/R2-H3a.md",
+      "blob_sha": "5727360e54831f846ffa91ccd72dc9a5268fe115"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/papers/R2-H3b.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/papers/R2-H3b.md",
+      "blob_sha": "69465b358dd0eba33970618f9a4a6fe79803cb26"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/pdf/R2-H3a.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/pdf/R2-H3a.pdf",
+      "blob_sha": "1a2422e6714780128539b9fbfdffda37dbb2ab40"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/pdf/R2-H3b.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/pdf/R2-H3b.pdf",
+      "blob_sha": "fa47aea016745bef88d9182118b348b4472eef49"
+    },
+    {
+      "batch": "W6-D1.R2.H3",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R2-H3/pdf/manuscript.pdf",
+      "blob_sha": "e9211efc6d13961e0269614ef15cbe91f5760964"
     }
   ]
 }
