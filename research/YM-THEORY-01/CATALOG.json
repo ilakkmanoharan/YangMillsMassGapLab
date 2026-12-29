@@ -132,36 +132,42 @@
               "component_prs": [
                 {
                   "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/57",
-                  "head": "b29d1804179b743c69e4cfb906df84d1bbfad171"
+                  "head": "d51ba0a06511755ee747b9a4e2477bdeeb829266"
                 },
                 {
                   "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/58",
-                  "head": "79ba9ff84375c123a84c120a362a8e45f8a78bcd"
+                  "head": "218f47c7e9f7a7f91f47b92035817833d5d6e62d"
                 }
               ],
-              "exact_head": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+              "exact_head": "adee922f7946cb226aa8aaf93bcc2d66c7ea3da4",
               "source_blob": "fbb79f5bf54c07dbc364fdb1a0c7cf67595abb72",
               "source_sha256": "2457c29f5daec299115a607d2b7721ef5401d07ebb3e3a69c16cd1d9cde004ab",
               "verification_scope": "6 Python tests; 12 quadrature radii, 1152 deterministic synthetic triples and 7161 rational scalar cases. No lattice ensemble; Lean not run.",
-              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/09c4f265b1cd0e391b1b63d4c9133612962df466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/CHECKER_STATUS.md",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/adee922f7946cb226aa8aaf93bcc2d66c7ea3da4/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/CHECKER_STATUS.md",
               "public_archives": [
                 {
                   "repo": "ilakkmanoharan/YangMillsMassGapLab",
                   "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/52",
-                  "head": "6401b30c48aa7dc2dc509ff90a10034adf56924d",
-                  "canonical_blobs_matched": 19
+                  "head": "a984087e8d45ab52c2e0a179b98b07b0cdaf2e40",
+                  "canonical_blobs_matched": 20
                 },
                 {
                   "repo": "ilakkmanoharan/ilak-conjectures",
                   "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/98",
-                  "head": "4acb1946adefad28b53bbcd8dc25daafbd0ad9ef",
-                  "canonical_blobs_matched": 19
+                  "head": "a4703417275ada056a9c5e93c9f84bb314c2c278",
+                  "canonical_blobs_matched": 20
                 },
                 {
                   "repo": "ilakkmanoharan/lemmalib",
                   "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/101",
-                  "head": "77207d7e1e6b823071ec37fef9686a8a2726b1bd",
-                  "canonical_blobs_matched": 19
+                  "head": "e6d2b9d1134d3e0e84c7b3fff7f5f7d7697f9bb4",
+                  "canonical_blobs_matched": 20
+                },
+                {
+                  "repo": "ilakkmanoharan/LemmaPilot-evidence",
+                  "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/75",
+                  "head": "5225fcf64f3c0f3d320251aa1eb1e2ceadf4e746",
+                  "canonical_blobs_matched": 20
                 }
               ],
               "official_status": "Exact registered matching target not demonstrated; no accepted exact check or official receipt.",
@@ -170,7 +176,41 @@
                 "common-history representation and endpoint pushforward (open physically)",
                 "prior W6-D1 finite cutoff"
               ],
-              "next_action": "Derive actual staple directional/radial budgets from Wilson twist couplings, controlling initial/residual and same-history terms uniformly in cutoff and volume; run exact pinned scalar helpers only in trusted included runner."
+              "next_action": "Derive actual staple directional/radial budgets from Wilson twist couplings, controlling initial/residual and same-history terms uniformly in cutoff and volume; run exact pinned scalar helpers only in trusted included runner.",
+              "previous_staged_revision": {
+                "head": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+                "component_prs": [
+                  {
+                    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/57",
+                    "head": "b29d1804179b743c69e4cfb906df84d1bbfad171"
+                  },
+                  {
+                    "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/58",
+                    "head": "79ba9ff84375c123a84c120a362a8e45f8a78bcd"
+                  }
+                ],
+                "public_archives": [
+                  {
+                    "repo": "ilakkmanoharan/YangMillsMassGapLab",
+                    "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/52",
+                    "head": "6401b30c48aa7dc2dc509ff90a10034adf56924d",
+                    "canonical_blobs_matched": 19
+                  },
+                  {
+                    "repo": "ilakkmanoharan/ilak-conjectures",
+                    "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/98",
+                    "head": "4acb1946adefad28b53bbcd8dc25daafbd0ad9ef",
+                    "canonical_blobs_matched": 19
+                  },
+                  {
+                    "repo": "ilakkmanoharan/lemmalib",
+                    "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/101",
+                    "head": "77207d7e1e6b823071ec37fef9686a8a2726b1bd",
+                    "canonical_blobs_matched": 19
+                  }
+                ]
+              },
+              "scientific_identity_status": "R1.H1 local, R2.H1 chain; component graph aliases mapped, current-head reviews unresolved"
             }
           ]
         }
