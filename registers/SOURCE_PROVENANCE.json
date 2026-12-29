@@ -5311,6 +5311,121 @@
       "source_ref": "f0b1d96a4b34bb94e588b2e734f3d6e1edcc9694",
       "source_path": "research/yang-mills-h2-verified-2026-12-25/conditional-reductions-paper-2026-12-26.md",
       "blob_sha": "a52236bfead4e415559207758de0cccac853b020"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/VERIFICATION_MATRIX.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/VERIFICATION_MATRIX.md",
+      "blob_sha": "a22c27c079b35c4138c93302472580d662fd029a",
+      "revision": "H2 extension registration; preserve prior record"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/BATCH_MANIFEST.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/BATCH_MANIFEST.json",
+      "blob_sha": "8e21beb606a95d773bbfee265bc7059b9376d9b8"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/OPEN_PROBLEMS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/OPEN_PROBLEMS.md",
+      "blob_sha": "19a4de80438d931fc42b08457e391378549a5a40"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/README.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/README.md",
+      "blob_sha": "14d18f704fe3b05d91bf291ebe7134e96524516b"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/SHA256SUMS",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/SHA256SUMS",
+      "blob_sha": "08a14dd0a7bc4658f4e3c4dff6af92cf4664335c"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/companion/proof.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/companion/proof.md",
+      "blob_sha": "09392dd022e43fac813ea90f6a9609034344c9f7"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/companion/proof.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/companion/proof.pdf",
+      "blob_sha": "671aaf82461c382b24010e278d72b12aa7d8802f"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/CHECKER_STATUS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/CHECKER_STATUS.md",
+      "blob_sha": "768c7ba5fe6d38c3155504e36c64afae688e8aa2"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/lean/SharpProbe.lean",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/lean/SharpProbe.lean",
+      "blob_sha": "8a99ab8361f07e16b19c2cede84b628b21cade5d"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/manuscript.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/manuscript.md",
+      "blob_sha": "0c4f01744914b0bb93ea375bce365758e20edf15"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/pdf/manuscript.pdf",
+      "blob_sha": "2b761aacb8655a62d48b0977117c11b2bd25db89"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/tests/test_sharp_probe.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/tests/test_sharp_probe.py",
+      "blob_sha": "94028017ad4f1c4409b4d957de4eae6ae36bb556"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/reductions/R2/README.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/reductions/R2/README.md",
+      "blob_sha": "d8f70a4fde50be5298d13b8aa13ab7c8638f5522",
+      "revision": "H2 extension registration; preserve prior record"
+    },
+    {
+      "batch": "W6-54.R2.H2",
+      "destination": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/reductions/R2/hypotheses/R2.H2.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "4dffe1830cbbdf1a9ac7292320e0c42424bab234",
+      "source_path": "theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/reductions/R2/hypotheses/R2.H2.md",
+      "blob_sha": "621f2af15c75240feda4cbd0c06ea4f8d369e122",
+      "revision": "H2 extension registration; preserve prior record"
     }
   ]
 }
