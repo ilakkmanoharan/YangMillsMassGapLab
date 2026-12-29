@@ -126,6 +126,20 @@
               "mirror_provenance": "15 packet blobs independently matched against canonical immutable source",
               "mirror_revision": "e7b4fd2909ec1ebb9086b602ddb2b386a55db7f4",
               "review_followup": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/49 (subsequent H3b manuscript review; separate exact revision, not a new Lean check)"
+            },
+            {
+              "id": "W6-D1.R3.H4",
+              "status": "conditional analytic; Lean candidates unexecuted",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/59",
+              "exact_head": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+              "component_prs": [
+                "https://github.com/ilakkmanoharan/YangMillsResearch/pull/57",
+                "https://github.com/ilakkmanoharan/YangMillsResearch/pull/58"
+              ],
+              "source_sha256": "2457c29f5daec299115a607d2b7721ef5401d07ebb3e3a69c16cd1d9cde004ab",
+              "receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/09c4f265b1cd0e391b1b63d4c9133612962df466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/CHECKER_STATUS.md",
+              "official_status": "no exact target demonstrated",
+              "next_action": "Establish actual common-history Wilson representation and uniform angular/radial budgets; run candidate exact pins only when trusted included runner available"
             }
           ]
         }

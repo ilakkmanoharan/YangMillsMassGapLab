@@ -1115,6 +1115,18 @@
       "mirror_pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/48",
       "official_status": "not eligible exact target demonstrated; no official receipt; classical inequality",
       "review_followup": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/49 (subsequent H3b manuscript review; separate exact revision, not a new Lean check)"
+    },
+    {
+      "id": "W6-D1.R3.H4",
+      "title": "A directional staple budget for finite SU(2) Wilson heat-bath histories",
+      "area": "02-charged-sector",
+      "path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/",
+      "pdf": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "09c4f265b1cd0e391b1b63d4c9133612962df466",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/59",
+      "status": "conditional analytic; scalar Lean unexecuted; axiom verdict unobserved",
+      "packet_file_count": 19
     }
   ]
 }
