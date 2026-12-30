@@ -77,3 +77,9 @@ Owner-directed architecture: explicit problem/concept-specific repositories own 
 ## Concept archive / execution lab separation — owner directive, 2026-12-30
 Read [repository role design](designs/REPOSITORY_ROLE.md) and [machine-readable role](designs/repository-role.json). **Role: execution.** Canonical Yang–Mills execution lab for new approved public-safe daily prompts, objectives, tasks, research attempts, verification, generated deliverables and handoffs. The public repository may contain only sanitized task records; private original intake remains on the established authorized private branch. Existing chapter/paper copies are historical evidence, not a second authoritative book. This role-specific organization supersedes previous mirror/duplicate-topic ownership descriptions; it does not transfer legacy task leases or change existing upstream eligibility, atomic batching, exact Lean/axiom verification, private-release, or zero-overage gates. Preserve paths, history and real receipts. Use only the authorized existing official submission writer. Do not create a second scheduler. Migration must be read-back verified before cutover.
 <!-- concept-archive-execution-v1:end -->
+
+## Concept-family contract (2026-12-30)
+
+Own day-to-day execution under the existing lease and prompt-intake authority until verified cutover. Store tasks, private intake only on approved private surfaces, reductions, hypotheses, proof attempts, verification receipts, paper/PR manifests and operations. A public lab receives only sanitized artifacts.
+
+Follow [repository role](designs/REPOSITORY_ROLE.md). Use immutable evidence, exact-conjecture identity gate, numbered objectives/reductions/hypotheses, actual Lean check, atomic batch and actual receipts. Never infer publication or proof status. Do not take leases or activate new paid workers until verified cutover.
