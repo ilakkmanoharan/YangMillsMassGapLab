@@ -1,3 +1,6 @@
-# Wilson bridge obstruction: restricted verification candidate
+# YM-WB-CM-01
+Rare-event obstruction to uniform relative moments: a Lean-verified **conditional** Wilson bridge criterion.
 
-Public-safe isolated kernel preflight; not a paper release or official submission. The independent formal statements are the scalar staple coefficient, geometric exponent gaps for unit-quaternion coordinate constraints, a general event Hölder inequality, and the conditional no-uniform-moment theorem given actual ordinary/residual concentration. Run the pinned public CI; no result is certified until exact logs and axioms are observed. The full Wilson conditional law, Haar cap estimates, disintegration, and actual physical concentration remain separate proof obligations. No continuum gap or official venue result is claimed. No private manuscript or references are copied.
+[Editable paper](manuscript.md) | [PDF](Research_Paper.pdf) | [Reductions](REDUCTIONS.md) | [Verification matrix](VERIFICATION_MATRIX.json) | [Lean source](Obstruction.lean) | [Open obligations](OPEN_PROBLEMS.md)
+
+Eleven kernel-checked declarations, only the three standard foundational axioms. The actual Wilson/Haar disintegration and event concentration are OPEN. No continuum Yang–Mills mass gap or upstream acceptance claim. Reproduction instructions and exact evidence are in the paper and receipt.
