@@ -499,6 +499,16 @@
                   "canonical_blobs_matched": 23
                 }
               ]
+            },
+            {
+              "id": "W6-D1.R3.H13T-G",
+              "status": "finite analytic; actual 1+1D Wilson special case; six accepted scoped Lean declarations; full 3+1D OPEN",
+              "statement": "Finite posterior reduction and Wilson circle uniform bound; interacting 3+1D OPEN",
+              "source_commit": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+              "parent_pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/115",
+              "paper": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/8f09d6dcd19099afd3658d1e959e98af66ab19bd/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/manuscript.pdf",
+              "next_action": "Uniform projected conditional Wilson covariance in 3+1D.",
+              "kernel_receipt": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028"
             }
           ]
         }
