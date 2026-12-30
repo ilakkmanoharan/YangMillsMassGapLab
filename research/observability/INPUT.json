@@ -1,7 +1,7 @@
 {
   "schema": "research-observability.v1",
   "family": "YM",
-  "observed_at": "2026-12-30T19:38:25.276Z",
+  "observed_at": "2026-12-30T19:59:31Z",
   "coverage_complete": false,
   "nodes": [
     {
@@ -224,13 +224,18 @@
   "repositories": [
     {
       "role": "lab",
-      "pr_total": 70,
-      "pr_open": 69,
+      "pr_total": 71,
+      "pr_open": 70,
       "pr_closed": 1,
       "search_incomplete": false,
-      "source_head": "2027d20cc4f03e7b42e43616d466fce2cdc6f180",
-      "workflow_runs_total": 0,
-      "latest_run": null,
+      "source_head": "b5ef78cfd41f80b622dac2787a816f12ad081761",
+      "workflow_runs_total": null,
+      "latest_run": {
+        "url": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/actions/runs/52826970454",
+        "status": "completed",
+        "conclusion": "success",
+        "head_sha": "fcaf4bddf59438bfef8db7fa159ccae9926d2be8"
+      },
       "worker_enabled": null
     }
   ],

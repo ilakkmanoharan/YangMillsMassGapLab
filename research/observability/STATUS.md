@@ -1,9 +1,9 @@
 # Research observability checkpoint — Yang–Mills mass gap
 
-Observed 2026-12-30T19:38:25.276Z; source head `2027d20cc4f03e7b42e43616d466fce2cdc6f180`. Role: **lab**. Designated lab may project issues and native milestones only through current authoritative dispatcher, with explicit verified authorization; do not create an independent worker. Public labs only publish public-safe nodes.
+Observed 2026-12-30T19:59:31Z; source head `b5ef78cfd41f80b622dac2787a816f12ad081761`. Role: **lab**. Designated lab may project issues and native milestones only through current authoritative dispatcher, with explicit verified authorization; do not create an independent worker. Public labs only publish public-safe nodes.
 
-- PRs (GitHub search, all): **70**; open **69**; closed **1** (not necessarily merged).
-- Latest repository Actions run: No run returned by Actions listing; external hourly scheduler tracked separately.
+- PRs (GitHub search, all): **71**; open **70**; closed **1** (not necessarily merged).
+- Latest repository Actions run: success (https://github.com/ilakkmanoharan/YangMillsMassGapLab/actions/runs/52826970454), checked workflow head fcaf4bddf59438bfef8db7fa159ccae9926d2be8; not necessarily current main.
 - Indexed node counts (partial source records, not full historical totals): theory 1; conjecture 0; objective 4; reduction 9; hypothesis 13; proof 0.
 - Full-hypothesis Lean proofs in normalized index: no exact full-statement receipt imported; count **unknown across history**, not evidence of no proofs. Historical register: 47 paper IDs, 185 reduction occurrences, 434 hypothesis occurrences and 48 distinct checked declaration/source pairs including restricted support; not universal proof.
 - **Blocker:** historical coverage incomplete. 
