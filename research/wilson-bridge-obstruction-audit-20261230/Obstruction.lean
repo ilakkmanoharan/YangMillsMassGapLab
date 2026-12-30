@@ -12,7 +12,7 @@ namespace WilsonBridgeObstruction
 def Geometry (x z r : ℝ) : Prop :=
   -1 ≤ x ∧ x ≤ 1 ∧ 0 ≤ z ∧ z^2 ≤ 1-x^2 ∧ 0 ≤ r ∧ r^2 = 2+2*x
 
-def exponent (x z r : ℝ) : ℝ := x/10 + z - r
+noncomputable def exponent (x z r : ℝ) : ℝ := x/10 + z - r
 
 /-- The conditional scalar coefficient from five unshared staples and the initial link. -/
 theorem first_field_coefficient : (-1 + 1/20 + 1/20 + 1 - 1 + 1 : ℝ) = 1/10 := by
@@ -150,11 +150,20 @@ theorem no_uniform_moment_bound {α : Type*} [MeasurableSpace α]
     simpa only [mul_zero] using
       ((ENNReal.continuous_const_mul hKpow).tendsto (0 : ℝ≥0∞)).comp hpows
   have hevent : ∀ᶠ n in atTop, K ^ (1/p) * (μ n (E n)) ^ (1/q) < (1/2 : ℝ≥0∞) :=
-    (tendsto_order.1 ht).2 _ (by positivity)
+    (tendsto_order.1 ht).2 _ (ENNReal.div_pos (by norm_num) (by simp))
   obtain ⟨n, hn⟩ := (hlarge.and hevent).exists
   have hb := event_holder (μ n) (E n) hpq (D n) (hD n)
   have hm := mul_le_mul_right' (ENNReal.rpow_le_rpow (hbound n) hp0.le) ((μ n (E n)) ^ (1/q))
   exact (not_lt_of_ge (hn.1.trans (hb.trans hm))) hn.2
+
+/-- The conditional non-uniformity theorem for every fixed real p > 1. -/
+theorem no_uniform_moment_bound_of_one_lt {α : Type*} [MeasurableSpace α]
+    (μ : ℕ → Measure α) (E : ℕ → Set α) (D : ℕ → α → ℝ≥0∞)
+    {p : ℝ} (hp : 1 < p) (hD : ∀ n, Measurable (D n))
+    (hsmall : Tendsto (fun n => μ n (E n)) atTop (𝓝 0))
+    (hlarge : ∀ᶠ n in atTop, (1/2 : ℝ≥0∞) ≤ ∫⁻ a in E n, D n a ∂μ n) :
+    ¬ ∃ K : ℝ≥0∞, K ≠ ⊤ ∧ ∀ n, (∫⁻ a, D n a ^ p ∂μ n) ≤ K :=
+  no_uniform_moment_bound μ E D (Real.HolderConjugate.conjExponent hp) hD hsmall hlarge
 
 end WilsonBridgeObstruction
 
@@ -168,3 +177,4 @@ end WilsonBridgeObstruction
 #print axioms WilsonBridgeObstruction.gaps
 #print axioms WilsonBridgeObstruction.event_holder
 #print axioms WilsonBridgeObstruction.no_uniform_moment_bound
+#print axioms WilsonBridgeObstruction.no_uniform_moment_bound_of_one_lt
