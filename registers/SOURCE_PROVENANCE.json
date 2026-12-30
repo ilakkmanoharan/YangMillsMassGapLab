@@ -7338,6 +7338,222 @@
       "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/render.sh",
       "blob_sha": "6a0e7a3c10e65d2c8d4bb79bce050c5014717837",
       "status": "finite analytic; actual 1+1D Wilson special case; six accepted scoped Lean declarations; full 3+1D OPEN"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/BATCH_REGISTRATION.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/BATCH_REGISTRATION.json",
+      "blob_sha": "f82ccba8ea554d4acf352f25444bf07f1dbdfb99",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/CATALOG_ENTRY.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/CATALOG_ENTRY.json",
+      "blob_sha": "0d5dafccab102802be3a9d99553a03f8945897ed",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/HYPOTHESES.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/HYPOTHESES.md",
+      "blob_sha": "d2d9988fc56187c485a70a47c79be5543cb6049d",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/IDENTITIES.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/IDENTITIES.json",
+      "blob_sha": "9dd242e5f7aa90b90c646ff41b990d3c371aca3d",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/MANIFEST.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/MANIFEST.json",
+      "blob_sha": "08cb47df0f233d80fa53b7c838323820fcd7e951",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/PUBLICATION_RECEIPTS.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/PUBLICATION_RECEIPTS.md",
+      "blob_sha": "d078110163c13d85eebaabc9a1cd1ff4fb05549c",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/VERIFICATION_MATRIX.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/VERIFICATION_MATRIX.md",
+      "blob_sha": "0ed0fb9fc12adcb15d6ac9799713f780b0bf8011",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/companion/conditional-tube.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/companion/conditional-tube.md",
+      "blob_sha": "939c8471d24b3978645e8bc7d24b4823b02bc594",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/companion/cycle-tube.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/companion/cycle-tube.md",
+      "blob_sha": "1c62d2ecb3d65990fafa3b789d9127bc6541a082",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/companion/scalar-proof.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/companion/scalar-proof.md",
+      "blob_sha": "c416994921e84680a3390092b6e62a4f54bd257a",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/evidence/KERNEL_RECEIPT.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/evidence/KERNEL_RECEIPT.json",
+      "blob_sha": "4f193d753b97b2a9124e1348973298d62ffd76f0",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/evidence/check.json",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/evidence/check.json",
+      "blob_sha": "d78277aab371de0fa5639222a4a3cf13efa8bbc1",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/experiments/check.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/experiments/check.py",
+      "blob_sha": "a08712a6135fffcee933ba6550dd79d1eccf0ea9",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/experiments/render_pdf.py",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/experiments/render_pdf.py",
+      "blob_sha": "4f0773f147976f44230ebcb8cade77794b53dfe0",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/formal/CycleTube.lean",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/formal/CycleTube.lean",
+      "blob_sha": "b1975716817bb7f6f4c6f6315be32477df6d952f",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/formal/SHA256SUMS",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/formal/SHA256SUMS",
+      "blob_sha": "4cfdb57c8892d40dc4a5f193786fdfe26262f0aa",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/formal/lakefile.toml",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/formal/lakefile.toml",
+      "blob_sha": "69140e648f426b99b1342b94023e98f961165a8c",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/formal/lean-toolchain",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/formal/lean-toolchain",
+      "blob_sha": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/manuscript.md",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/manuscript.md",
+      "blob_sha": "eab7ebcbadfd126ea42ce9169c25cc109c2cc299",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/pdf/conditional-tube.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/pdf/conditional-tube.pdf",
+      "blob_sha": "0fbc5ae3fc9f74bbedca149cd7af850d4b89d6aa",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/pdf/cycle-tube.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/pdf/cycle-tube.pdf",
+      "blob_sha": "9fec6e160071e927bab9fbc78035ca8284d3ce7e",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/pdf/manuscript.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/pdf/manuscript.pdf",
+      "blob_sha": "310a1c7a6edf78b8c2a8fbca66c696d8902695f3",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/pdf/scalar-proof.pdf",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/pdf/scalar-proof.pdf",
+      "blob_sha": "f6eba60c981d875f069d8a43e023b932010a3b31",
+      "status": "exact staged finite packet; no full theorem verification"
+    },
+    {
+      "batch": "W6-D1.R3.H13T-I-TUBE",
+      "destination": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/SHA256SUMS",
+      "source_repo": "ilakkmanoharan/YangMillsResearch",
+      "source_ref": "58ba5c2b5060f627f0e88cd3c203dc37d6573bea",
+      "source_path": "theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-TUBE/SHA256SUMS",
+      "blob_sha": "ff1ac1b5c9bba5e24b57cbef238c78d6db62a723",
+      "status": "exact staged finite packet; no full theorem verification"
     }
   ],
   "historical_source_files": [
