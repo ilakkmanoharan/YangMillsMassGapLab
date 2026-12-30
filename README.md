@@ -1,3 +1,13 @@
+# Yang–Mills Mass Gap Lab — Research execution
+
+This is the topic execution lab: approved prompt summaries, daily research objectives, tasks, experiments, proof attempts, Lean verification, deliverables, and submission receipts. The canonical research book is [YangMillsResearch](https://github.com/ilakkmanoharan/YangMillsResearch).
+
+[Role design](designs/REPOSITORY_ROLE.md) · [Prompts](prompts/) · [Daily tasks](everyday-tasks/) · [Queue status](task-queue/) · [Experiments](research-experiments/) · [Lean verification](lean-verification/) · [Deliverables](deliverables/) · [Receipts](submission-receipts/) · [Handoff](research-handoff/)
+
+Public-safe artifacts only. The original prompt and private execution state stay on the existing authorized private intake route. No new execution lease or independent official submission writer is created. The archive content below remains a historical reference; the canonical book is maintained separately.
+
+---
+
 # Yang–Mills Research — Ilakkuvaselvi Manoharan
 
 A public research archive documenting the route toward the four-dimensional Yang–Mills existence and mass-gap problem.
@@ -30,3 +40,4 @@ Research direction: Ilakkuvaselvi Manoharan ([ORCID](https://orcid.org/0009-0008
 4. Relativistic continuum reconstruction and survival of the gap.
 
 Read the original [Clay problem statement](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf).
+

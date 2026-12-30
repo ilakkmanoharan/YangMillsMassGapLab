@@ -1,0 +1,14 @@
+{
+  "schema": "lemmapilot.research-handoff.v1",
+  "status": "example-not-an-actual-handoff",
+  "topic": "YM",
+  "paper_id": "REPLACE",
+  "objective_id": "REPLACE",
+  "concept_chapter": "REPLACE",
+  "source_commit": "REPLACE",
+  "visibility": "public-approved",
+  "reviewed": false,
+  "proofs": [],
+  "public_receipts": [],
+  "open_obligations": []
+}
