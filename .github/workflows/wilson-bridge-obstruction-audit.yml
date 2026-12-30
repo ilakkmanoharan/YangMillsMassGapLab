@@ -1,0 +1,48 @@
+name: Wilson bridge obstruction restricted Lean audit
+on:
+  push:
+    branches: ['audit/wilson-bridge-obstruction-20261230']
+    paths:
+      - 'research/wilson-bridge-obstruction-audit-20261230/**'
+      - '.github/workflows/wilson-bridge-obstruction-audit.yml'
+permissions:
+  contents: read
+jobs:
+  kernel:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: research/wilson-bridge-obstruction-audit-20261230
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Pin and fetch mathlib
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          lake update
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          lake exe cache get Mathlib/MeasureTheory/Integral/MeanInequalities.lean Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean Mathlib/Topology/Instances/ENNReal/Lemmas.lean Mathlib/Tactic.lean
+      - name: Exact kernel and allowed axioms
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD
+          sha256sum -c SHA256SUMS
+          if grep -nE '(^|[[:space:]])(sorry|admit|axiom)([[:space:]]|$)' Obstruction.lean; then exit 1; fi
+          lake env lean Obstruction.lean 2>&1 | tee /tmp/obstruction-audit.log
+          if grep -Eq 'sorryAx|Lean.ofReduceBool|error:' /tmp/obstruction-audit.log; then exit 1; fi
+          if grep 'depends on axioms:' /tmp/obstruction-audit.log | grep -Ev 'depends on axioms: \[\]|depends on axioms: \[(propext|Classical.choice|Quot.sound)(, (propext|Classical.choice|Quot.sound))*\]' ; then exit 1; fi
+          if grep -E 'does not depend on any axioms|depends on axioms:' /tmp/obstruction-audit.log | wc -l | grep -vx 10; then exit 1; fi
+          echo "Ten declarations requested and permitted axiom verdicts observed. Scope: geometric inequalities and conditional measure theorem only."

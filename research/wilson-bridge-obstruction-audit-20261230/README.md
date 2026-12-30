@@ -1,0 +1,3 @@
+# Wilson bridge obstruction: restricted verification candidate
+
+Public-safe isolated kernel preflight; not a paper release or official submission. The independent formal statements are the scalar staple coefficient, geometric exponent gaps for unit-quaternion coordinate constraints, a general event Hölder inequality, and the conditional no-uniform-moment theorem given actual ordinary/residual concentration. Run the pinned public CI; no result is certified until exact logs and axioms are observed. The full Wilson conditional law, Haar cap estimates, disintegration, and actual physical concentration remain separate proof obligations. No continuum gap or official venue result is claimed. No private manuscript or references are copied.
