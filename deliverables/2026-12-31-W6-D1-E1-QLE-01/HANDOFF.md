@@ -1,0 +1,2 @@
+# QLE-01 execution handoff
+Same research packet as YangMillsResearch #155 (immutable source commit 27676741fbc45948b7d9a440620ab184c82a1b64). Six exact local Lean declarations; 18 checked packet blobs. No independent proof count or official submission, no queue or lease mutation. Existing sole writer should evaluate P1–P5 and exact eligible targets; P3 is decisive. Verify scope against evidence/verification.json. No paid compute or duplicate external submission.
